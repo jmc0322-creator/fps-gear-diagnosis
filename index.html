@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기어 세팅 진단</title>
+<meta name="description" content="FPS 감도·마우스·키보드 세팅 진단과 폴링레이트·스트레이프·에임 테스트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: 하드웨어 드라이버 소프트웨어처럼 조용하고 정확함
+IDEA: 엔지니어링 스펙 시트 + 계측기
+PICTURE: 처방 수치 자체(큰 고정폭 숫자)와 실시간 측정 그래프
+COLOUR and TYPE: #09090B / #111113 / #27272A 헤어라인 / #FAFAFA / #71717A, Inter + Noto Sans KR + JetBrains Mono
+LAYOUT: 위저드는 중앙 단일 컬럼, 결과는 2단 스펙 시트 + 하단 테스트 탭
+*/
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{background:#09090B}
+body{margin:0;color:#FAFAFA;font-family:Inter,"Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;word-break:keep-all}
+input[type=number]{-moz-appearance:textfield}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+::selection{background:#FAFAFA;color:#09090B}
+.scroll{scrollbar-width:none}
+@keyframes stepIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.step-in{animation:stepIn .32s cubic-bezier(.2,.7,.2,1) both}
+.toast-in{animation:stepIn .2s ease-out both}
+@media (prefers-reduced-motion:reduce){.step-in,.toast-in{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<noscript>이 도구는 JavaScript가 필요합니다.</noscript>
+<script type="module" src="/src/App.jsx"></script>
+</body>
+</html>
